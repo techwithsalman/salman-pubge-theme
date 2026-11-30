@@ -5,3 +5,15 @@
 
 # Checkpoint helper runtime output; never ignore website assets.
 /checkpoints/**/__pycache__/
+
+# Temporary browser QA profiles, cache, and test scripts
+/NVIDIA Corporation/
+phase6/chrome_temp*/
+phase6/temp_*/
+phase6/test_*
+phase6/audit_mobile.js
+phase6/font-inspection-deps/
+phase6/__pycache__/
+**/__pycache__/
+*.pyc
+temp_git/

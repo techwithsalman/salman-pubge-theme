@@ -1,0 +1,62 @@
+{
+  "next-16.0.11": {
+    "url": "https://raw.githubusercontent.com/vercel/next.js/v16.0.11/license.md",
+    "sha256Source": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+  },
+  "react-52684925": {
+    "url": "https://raw.githubusercontent.com/facebook/react/52684925/LICENSE",
+    "sha256Source": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+  },
+  "three-r187": {
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/r187/LICENSE",
+    "sha256Source": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+  },
+  "react-three-fiber-9.8.2": {
+    "url": "https://raw.githubusercontent.com/pmndrs/react-three-fiber/v9.8.2/LICENSE",
+    "sha256Source": "9c35b5de7b7493a707fffe4eb23bd2f7f449153c1911f7c6eefb4e591fd5349a"
+  },
+  "core-js-3.38.1": {
+    "url": "https://raw.githubusercontent.com/zloirock/core-js/v3.38.1/LICENSE",
+    "sha256Source": "51aff0fa92ac49e01ce6ba0fed992b0a34f8afe15203dd5f38c43f9e88b0167b"
+  },
+  "drei-version-unverified": {
+    "url": "https://raw.githubusercontent.com/pmndrs/drei/master/LICENSE",
+    "sha256Source": "2e36b208b403882158daf95cae207087bbb830db4d434a79ebafffca177244c8"
+  },
+  "lucide-version-unverified": {
+    "url": "https://raw.githubusercontent.com/lucide-icons/lucide/main/LICENSE",
+    "sha256Source": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+  },
+  "font-intertight": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/intertight/OFL.txt",
+    "sha256Source": "50240ab035cf1b6b3307940235481d515c4b6de3ab1fa843dbe59e7892cb9d58"
+  },
+  "font-caveatbrush": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/caveatbrush/OFL.txt",
+    "sha256Source": "21b54eb0d7513524798a00dfbaf99a02c003a0012a728cc5f0e02d24c50482fb"
+  },
+  "font-anton": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/OFL.txt",
+    "sha256Source": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4"
+  },
+  "font-ibmplexmono": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/OFL.txt",
+    "sha256Source": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+  },
+  "font-inter-66647c0bb": {
+    "url": "https://raw.githubusercontent.com/rsms/inter/66647c0bb/LICENSE.txt",
+    "sha256Source": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+  },
+  "font-spacegrotesk": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/OFL.txt",
+    "sha256Source": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72"
+  },
+  "font-readexpro": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/readexpro/OFL.txt",
+    "sha256Source": "b41267a3903a45955f77b44596e080480c577fb7221df59672d0bc8cd8cd4b6f"
+  },
+  "gsap-3.13.0-source-header": {
+    "url": "https://raw.githubusercontent.com/greensock/GSAP/3.13.0/src/gsap-core.js",
+    "sha256Source": "0ea9a4d388df8633856a61f4df8e2de3858aa7812dcf79b727f935eaf15e7b6e"
+  }
+}

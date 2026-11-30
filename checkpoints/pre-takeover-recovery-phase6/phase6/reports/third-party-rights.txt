@@ -1,0 +1,142 @@
+THIRD-PARTY RIGHTS AND CV EVIDENCE REVIEW
+Audit date: 2026-11-30
+Source: current downloaded/personalized development build.
+
+SUMMARY
+The identified major libraries have upstream redistribution terms. The seven active font families
+have embedded OFL links and matching upstream OFL notices. This does not authorize the original
+bespoke application code or downloaded images/video. Original project licensing remains a deployment
+blocker. A complete dependency bill of materials cannot be reconstructed conclusively from minified
+chunks without a source package/lockfile or original license manifest.
+
+PRECISE RUNTIME VERSION EVIDENCE
+Paths below are relative to 2mcrafters.com/_next/static/chunks.
+
+Next.js 16.0.11
+  3794-3be9945a719e8342.js contains window.next={version:"16.0.11",appDir:!0}.
+  Upstream MIT license: https://raw.githubusercontent.com/vercel/next.js/v16.0.11/license.md
+  Copyright (c) 2025 Vercel, Inc.
+
+React / React DOM 19.3.0-canary-52684925-20251110
+  3794-3be9945a719e8342.js exposes React version with that complete string.
+  4bd1b696-43ba64781d20dbb7.js reports the same version and rendererPackageName:"react-dom".
+  React reconciler bundled in e49654ac.61e8e84f3695bd92.js separately reports reconcilerVersion:"19.3.0";
+  do not infer its exact package release from that shorter string.
+  Upstream MIT license pinned to matching commit prefix:
+  https://raw.githubusercontent.com/facebook/react/52684925/LICENSE
+  Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Three.js r187 (0.187.x revision identifier; patch release not encoded)
+  b536a0f1.5ce0c40327c4df77.js exports REVISION:()=>r.sPf.
+  bd904a5c.7ce1355f3bdfebab.js module 97650 maps sPf:()=>d and sets d="187".
+  Revision is verified; do not claim a recovered npm package lock for 0.187.0.
+  Upstream MIT license: https://raw.githubusercontent.com/mrdoob/three.js/r187/LICENSE
+  Copyright 2010-2026 three.js authors.
+
+@react-three/fiber 9.8.2 renderer identifier
+  e49654ac.61e8e84f3695bd92.js contains rendererPackageName:"@react-three/fiber",
+  rendererVersion:"9.8.2".
+  Upstream MIT license: https://raw.githubusercontent.com/pmndrs/react-three-fiber/v9.8.2/LICENSE
+  Copyright (c) 2019-2025 Poimandres.
+  The package.json at that upstream tag currently says 9.8.1; the built renderer string is 9.8.2.
+  This discrepancy is recorded instead of assuming a recovered release manifest.
+
+GSAP, ScrollTrigger and Observer 3.13.0
+  c15bf2b0-7d6c3f276061bcc4.js sets multiple core .version properties to "3.13.0".
+  3018-85e21a11389fb7d1.js sets Observer L.version and ScrollTrigger t1.version to "3.13.0".
+  Tagged source header: https://raw.githubusercontent.com/greensock/GSAP/3.13.0/src/gsap-core.js
+  ScrollTrigger header: https://raw.githubusercontent.com/greensock/GSAP/3.13.0/src/ScrollTrigger.js
+  Copyright 2008-2025 GreenSock; author Jack Doyle.
+  These are NOT MIT. The tagged package declares the GSAP Standard No Charge License:
+  https://raw.githubusercontent.com/greensock/GSAP/3.13.0/package.json
+  Terms: https://gsap.com/community/standard-license/
+  The retrieved terms permit ordinary website use, restrict competing visual animation builders,
+  and require retaining proprietary notices. This portfolio is an ordinary website use case;
+  that inference does not establish permission for the original website implementation.
+  Original GSAP source notice header is included in THIRD-PARTY-NOTICES.txt. Preserve it in packaging.
+
+core-js 3.38.1
+  polyfills-42372ed130431b0a.js includes version:"3.38.1", mode:"global", copyright and license URL.
+  Upstream MIT terms: https://raw.githubusercontent.com/zloirock/core-js/v3.38.1/LICENSE
+  Copyright (c) 2014-2024 Denis Pushkarev. Keep the embedded notice intact.
+
+IDENTIFIED BUT EXACT RELEASE NOT RECOVERABLE
+Drei: 5297.14a7f182a2394b88.js contains pmndrs/drei-assets HDR environment URLs and Drei helpers.
+  Current upstream MIT notice: https://raw.githubusercontent.com/pmndrs/drei/master/LICENSE
+  Copyright (c) 2020 react-spring. Version matching remains unverified.
+Lucide: icon components contain the lucide class prefix (for example 1417-c08761e29d90571f.js).
+  Current upstream ISC notice plus Feather-derived MIT notice:
+  https://raw.githubusercontent.com/lucide-icons/lucide/main/LICENSE
+  Version matching remains unverified; preserve both notices.
+Other transitive utilities/icons may be embedded without release identifiers or license headers.
+Do not represent this list as an exhaustive transitive dependency audit.
+
+ACTIVE FONT SUBSET
+The current portfolio homepage references 38 WOFF2 subsets across these seven CSS font families.
+This is the active CSS dependency subset, not a claim that every Unicode subset downloads at once.
+Fonts unused by these CSS files elsewhere in the archive were not included in this metadata audit.
+Exact per-file names, name-table metadata and OS/2 fsType are in font-metadata.json.
+All 38 inspected fonts have fsType=0 (that flag alone is not a license).
+
+Inter Tight: embedded Version 3.004; seven subsets.
+  Copyright 2022 The Inter Project Authors.
+  https://raw.githubusercontent.com/google/fonts/main/ofl/intertight/OFL.txt
+Caveat Brush: embedded Version 1.096; ttfautohint v1.3; two subsets.
+  Copyright 2015 Google Inc. All Rights Reserved.
+  https://raw.githubusercontent.com/google/fonts/main/ofl/caveatbrush/OFL.txt
+Anton: embedded Version 2.116; ttfautohint v1.8.3; three subsets.
+  Copyright 2020 The Anton Project Authors.
+  https://raw.githubusercontent.com/google/fonts/main/ofl/anton/OFL.txt
+IBM Plex Mono: embedded Version 2.3; twelve regular/medium subsets.
+  Embedded copyright: Copyright 2017 IBM Corp. All rights reserved.
+  Upstream OFL includes Reserved Font Name "Plex".
+  https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/OFL.txt
+Inter: embedded Version 4.001;git-66647c0bb; seven subsets.
+  Embedded copyright: Copyright 2016 The Inter Project Authors.
+  License retrieved at the exact embedded commit prefix, preserving the matching 2016 notice:
+  https://raw.githubusercontent.com/rsms/inter/66647c0bb/LICENSE.txt
+Space Grotesk: embedded Version 2.000; name-table family "Space Grotesk Light"; three subsets.
+  Copyright 2020 The Space Grotesk Project Authors.
+  https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/OFL.txt
+Readex Pro: embedded Version 1.205; four subsets.
+  Embedded copyright: Copyright 2019 The Readex Pro Project Authors.
+  Upstream OFL copyright line says 2018 and reserves "RevReading Lexend"; Google Fonts metadata
+  separately confirms the 2019 font copyright. Both original embedded and upstream notices retained.
+  https://raw.githubusercontent.com/google/fonts/main/ofl/readexpro/OFL.txt
+  https://raw.githubusercontent.com/google/fonts/main/ofl/readexpro/METADATA.pb
+
+The OFL licenses allow embedding/redistribution subject to their conditions, including copyright and
+license preservation. Include the provided notice file with the fonts. Do not remove embedded names.
+No font binaries were altered by this audit.
+
+CV COMPARISON (NO SENSITIVE PERSONAL FIELDS REPRODUCED)
+Verified against the existing supplied Salman-Khan-CV.pdf:
+  Name, email, telephone, Karachi location, Behance handle.
+  UNLIMITED DESIGNER: UI/UX Designer, 2019-2020.
+  OLIVE DIGITAL: UI/UX Designer, 2020-2024.
+  LEGENDESK: UI/UX Designer, 2024-Present.
+  Matriculation 2014-2016, named school and General Science; Intermediate in progress.
+  Figma, Photoshop, Illustrator, UI/UX research, prototyping/wireframing, responsive design.
+  The PDF explicitly describes HTML/CSS as basic understanding.
+
+Not substantiated by that PDF, even though present in the existing personalized website:
+  ASTRIK current Graphic Designer role and reels/short-form video responsibilities.
+  WordPress, Software & SaaS, AI Automation, and generic "Verified" skill classifications.
+  LinkedIn, Instagram, GitHub and Facebook account ownership (existing supplied-style values only).
+These are confirmation items, not findings that the claims are false. Do not invent replacements.
+The PDF calls the role Senior UI/UX Designer; the site uses the broader Designer & Developer.
+Current CV page does not invent named language proficiency and says details are available on request.
+The PDF includes sensitive personal fields not needed for a public portfolio; retain only the approved
+public CV content in any separately generated web/PDF version. This report does not reproduce those fields.
+
+REMAINING DEPLOYMENT BLOCKERS
+1. No license/permission record for original bespoke compiled application code or original decorative
+   robot/phone/vegetation/device assets. A public download or user-owned GitHub fork is not such a record.
+2. Transitive package release/license provenance incomplete without original source manifest.
+3. Unverified CV claims above require owner confirmation or omission from a verified-only public CV.
+4. New independent preview must still be approved before public deployment, per the user's instruction.
+
+DELIVERED NOTICE CANDIDATE
+phase6/THIRD-PARTY-NOTICES.txt includes full upstream redistribution notices plus preserved font
+copyright strings. Individual source copies and SHA-256 source hashes are in third-party-licenses/
+and license-sources.json. This is a notice candidate for the production bundle, not a clearance certificate.

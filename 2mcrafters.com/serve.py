@@ -51,7 +51,7 @@ class RangeHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
         path = urlsplit(self.path).path
         # Preserve obsolete files in the checkpoint, but retire their public routes.
         match = re.match(r"^/mohamedandaloussi/(?:(fr|ar|es)/)?work/([^/]+)(?:/|$)", path)
-        allowed = {'postnexa', 'salman-hridoy', 'tech-with-salman', 'salman-brand', 'toolhubpro', 'salman-creative', 'prompt-library', 'salman-furqan'}
+        allowed = {'postnexa', 'salman-hridoy', 'tech-with-salman', 'salman-brand', 'toolhubpro', 'prompt-library', 'salman-furqan'}
         destination = None
         if match and match.group(2) not in allowed:
             destination = "/mohamedandaloussi/" + ((match.group(1) + "/") if match.group(1) else "") + "work/"

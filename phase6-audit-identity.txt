@@ -1,0 +1,82 @@
+Phase 6 identity / authorization audit (2026-11-30)
+Workspace: C:\Users\HP\Downloads\salman-pubge-theme-main
+This audit describes the incoming development snapshot. Production verification is a separate step.
+
+PERSONAL INFORMATION
+The active homepage, CV page, and ME module 76358 consistently contain:
+  Salman Khan; Tech With Salman; salmandesigner24@gmail.com; +923152181308.
+  WhatsApp uses the same number.
+These contact details are independently corroborated by the supplied existing
+images/salman/Salman-Khan-CV.pdf (case difference only in the email).
+The CV corroborates behance.net/Salmandesigner2 and Karachi, Pakistan.
+The active data also lists:
+  linkedin.com/in/salman-khan-151a53430
+  instagram.com/salman.aicreator/
+  github.com/TechWithSalman
+  facebook.com/share/19Qq9k3cSA/
+These profile strings are existing personalized values, not independently authenticated account ownership.
+ASTRIK / Current appears in the personalized ME employment data, but is absent from the supplied CV;
+flag this role for confirmation. Other CV employers are UNLIMITED DESIGNER (2019-2020),
+OLIVE DIGITAL (2020-2024), and LEGENDESK (2024-Present).
+The supplied PDF contains additional sensitive personal fields; this report deliberately does not reproduce them.
+
+ORIGINAL IDENTITY / CONTENT FINDINGS
+README.md explicitly says: "Five original showreels remain pending approved replacement videos."
+It also says the original initials sculpture was retained and that downloaded files are not a
+claim of permission to redistribute them.
+Homepage metadata contains incorrect leftover "Salman Khan Tanger" and "Salman Khan Morocco" keywords.
+Canonical/JSON-LD URLs and route data contain localhost:8081 and /mohamedandaloussi/.
+Original owner contacts remain in unused historical pages:
+  andalossi90@gmail.com; +212688284783.
+Agency/archive pages contain 2m.crafters@gmail.com, +212539426105, and WhatsApp +212679805494.
+Exclude those pages, route data, owner projects, and agency resources from production.
+
+ACTIVE MEDIA REPAIRS REQUIRED
+_next/static/chunks/8447-c2247280dfd2b6a2.js:
+  module 2116 OfflineTV loads /images/mohamedandaloussi/profile/editing.mp4.
+  module 4093 CV scene O loads Graphic_designer.mp4, IT.mp4, meta.mp4, editing.mp4, photog.mp4.
+  CV posters use post-1, post-4, post-10, post-12, post-14 via module 31947 W_.
+_next/static/chunks/7552-e6e362ff53e10644.js Broadcast can already show project screenshot
+  captures when its selected channel's video is null; use that existing fallback.
+_next/static/chunks/5911-58f891d622708b1e.js lab motion loads editing.mp4 and labels its
+  marketing example "Tanja Marina Bay". Replace with approved theme media / Salman identity.
+_next/static/chunks/877-1993aea5864591d4.js module 31947:
+  W_ constructs original posts image URLs. Replace it with approved theme asset mapping.
+  BM channel data references the five original videos.
+  BX services array contains original agency artwork (exclude or replace if used).
+  Gallery Yx entries already use generated /images/salman/theme artwork and identify it as generated.
+_next/static/chunks/9682.f0a9df23cad9537c.js world module 59682:
+  function P loads original /_img/portfolio/websites/01.jpg-828.webp, 02.jpg-828.webp,
+  08.jpg-828.webp. Replace with Salman project screenshots.
+  function S extrudes original MA shape arrays from module 79044 (h.li, h.ZU, h.hL).
+  Module 79044 is in 877-1993aea5864591d4.js; replace polygon geometry with SK.
+
+BASELINE HASH COMPARISON
+All files under images/mohamedandaloussi/posts and images/mohamedandaloussi/profile
+match SHA-256 hashes in checkpoints/restored-baseline-v1.0/website-manifest.json.
+Thus these are original downloaded content, not personalized replacements.
+Original profile directory includes the five MP4s, CV.pdf, portfolio.pdf, portrait-800.webp.
+Original laptop directory includes badge-photo.webp, portrait-jacket-* images, case-* project
+videos/images, office-* video/images, robot-* images, iphone-* and plant.webp.
+The supplied salman-pubg-character.png is new, and current hero/CV portrait references use it.
+Gallery asphalt.webp, curb.webp, flowers.webp and soil.webp also match original baseline.
+Authorization of old ornamental device/robot/photo/texture assets is unconfirmed, even if reusable in appearance.
+
+AUTHORIZATION / LICENSING
+No LICENSE, COPYING, or NOTICE file was found in the downloaded website tree.
+No permission record for the original bespoke compiled website/application code was found.
+Retaining layout or functionality does not establish rights to republish the copied implementation.
+This is a deployment blocker until the owner confirms authorization or the component is replaced.
+Preserve any embedded third-party notices; core-js polyfills includes a copyright/license URL.
+The generic string "Photography: Unsplash & Pexels contributors (free licenses)." appears in
+some demo chunks, but is not per-asset proof of authorization for original owner media.
+Homepage font families are Inter Tight, Caveat Brush, Anton, IBM Plex Mono, Inter, Space Grotesk,
+and Readex Pro. Their font CSS files are 82283b00c2212628.css, 973784df2b220cac.css,
+and e12b67bf6b3c3dca.css. Obtain/preserve applicable original font license texts for packaged fonts.
+Current approved asset evidence: user's instruction identifies their seven projects, supplied hero,
+Designer Card, SK branding, existing generated theme art, and supplied day/night/footer images.
+New generated/procedural theme assets must remain identified as decorative/generated, not client work.
+
+AGENTS INSTRUCTIONS
+No AGENTS.md found in workspace, C:\Users\HP\Downloads, or C:\Users\HP.
+No original source package or package.json exists in this downloaded snapshot.
